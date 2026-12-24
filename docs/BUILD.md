@@ -52,6 +52,6 @@ python -I scripts/check.py
 
 ## Оформление
 
-Скриншоты получены отрисовкой интерфейса на тестовых данных. [Шапка README](images/header.svg) использует волны [Capsule Render](https://github.com/kyechan99/capsule-render) и анимацию [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg). Оба элемента встроены в SVG. Динамические значки загружает [Shields.io](https://shields.io/). При подготовке структуры пригодились [Best README Template](https://github.com/othneildrew/Best-README-Template), [BLANK_README.md](https://github.com/othneildrew/Best-README-Template/blob/main/BLANK_README.md) и [Awesome README](https://github.com/matiassingers/awesome-readme).
+Для [обложки репозитория](images/social.png) и скриншотов интерфейс отрисован на тестовых данных без переключения дисплея. [Шапка README](images/header.svg) использует волны [Capsule Render](https://github.com/kyechan99/capsule-render) и анимацию [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg). Оба элемента встроены в SVG. Динамические значки загружает [Shields.io](https://shields.io/). При подготовке структуры пригодились [Best README Template](https://github.com/othneildrew/Best-README-Template), [BLANK_README.md](https://github.com/othneildrew/Best-README-Template/blob/main/BLANK_README.md) и [Awesome README](https://github.com/matiassingers/awesome-readme).
 
 [Вернуться в репозиторий](../README.md)
