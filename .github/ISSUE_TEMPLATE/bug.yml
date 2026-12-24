@@ -1,0 +1,24 @@
+name: Ошибка
+description: Не переключается режим, не работает возврат или есть проблема с окном
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия приложения и Windows
+      placeholder: 0.7.2, Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: display
+    attributes:
+      label: Монитор, видеокарта и режим
+      description: Укажите подключение, модель, исходные и выбранные параметры, если они относятся к ошибке.
+      placeholder: Основной монитор, DisplayPort. С 2560 × 1440 при 144 Гц на 1920 × 1080 при 120 Гц.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Что вы сделали и что произошло?
+      description: Опишите ожидаемый результат и текст ошибки. Если экран гаснет, не повторяйте переключение ради отчёта.
+    validations:
+      required: true

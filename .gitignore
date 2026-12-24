@@ -1,0 +1,11 @@
+/.tools/
+/.xwin-cache/
+/target/
+/dist/
+*.log
+/.env
+/.env.*
+*.pfx
+*.key
+*.pdb
+__pycache__/

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.res binary
+*.bgra binary
+*.svg text eol=lf
+docs/images/** linguist-documentation
+assets/** linguist-generated
